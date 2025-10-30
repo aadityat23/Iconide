@@ -1,0 +1,21 @@
+/* Button hover/focus effects for dashboard */
+.create-btn {
+  color: #fff !important;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-left: 18px;
+  padding-top: 2px;
+  margin-left: -44px;
+  border: none !important;
+}
+.create-btn:hover, .create-btn:focus {
+  background: linear-gradient(90deg, #a78bfa 0%, #6366f1 100%) !important;
+  color: #fff !important;
+  transition: background 0.2s, color 0.2s;
+}
+
+.main-action-btn:hover, .main-action-btn:focus {
+  background: linear-gradient(90deg, #60a5fa 0%, #38bdf8 100%) !important;
+  color: #181a1b !important;
+  transition: background 0.2s, color 0.2s;
+} 
